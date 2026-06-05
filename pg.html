@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  /* EL SECRETO: Esto quita los espacios en blanco de las orillas */
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+  }
+  /* Alineamiento de los textos*/
+  div.a {
+    text-align: center;
+    color: rgb(0, 255, 170);
+  }
+
+  /*Tamaño de los textos*/
+  h1 {
+    font-size: 40px;
+  }
+
+  /* ENCABEZADO */
+  .header {
+    padding: 20px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+  }
+
+  .logo {
+    font-size: 40px;
+    margin-right: 15px;
+  }
+
+  /* BARRA VERDE */
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #3fc079;
+    width: 100%;
+  }
+
+  ul li {
+    float: left;
+  }
+
+  ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  ul li a:hover {
+    background-color: #9af3ad;
+  }
+
+  /* CUERPO PARA LA INFORMACION */
+  .container {
+    padding: 30px;
+    min-height: 400px;
+  }
+/*Diseño del cuadro donde va la informacion*/
+  .card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  /* FOOTER */
+  .footer {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+  }
+
+  /*TRANSFORMACION DE IMG*/
+  .image-section img {
+    width: 100%;
+    max-width: 200px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease; /* Animacion suave */
+  }
+
+  .image-section img:hover {
+    transform: scale(1.1); /* Se agranda un 20% */
+  }
+
+  /*ANIM BAR NAVEGACION*/
+  ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-weight: bold;
+  position: relative;
+  transition: all 0.3s ease; /* Animación suave */
+}
+
+ul li a:hover {
+  background-color: #5ae779;
+  transform: scale(1.1); /* Se agranda un poco */
+}
+
+/* Línea animada debajo del enlace */
+ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 3px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+
+ul li a:hover::after {
+  width: 100%; /* Se expande la línea al pasar el cursor */
+}
+
+</style>
+</head>
+<body>
+
+  <div class="a"> 
+      <h1>Clinica Dental</h1>
+  </div>
+
+  <ul>
+    <li><a href="pg.html">Inicio</a></li>
+    <li><a href="clientes.html">Clientes</a></li>
+    <li><a href="dentistas.html">Dentistas</a></li>
+    <li><a href="hc.html">Historial Clinico</a></li>
+    <li><a href="salas.html">Salas</a></li>
+  </ul>
+
+  <div class="container">
+    <div class="card">
+      <h2>Información del Negocio</h2>
+      <p>Nuestra clínica está especializada en odontología avanzada, ofreciendo servicios de limpieza, ortodoncia y cirugía con la mejor tecnología.</p>
+      <p>Consulta nuestras bases de datos en la barra de navegación para conocer a nuestros especialistas y catálogo de servicios.</p>
+    </div>
+  
+    <!-- Imagen debajo del cuadro blanco -->
+    <div class="image-section">
+      <img src="clinica.png" alt="Imagen de la clínica" style="width:100%; max-width:200px; display:block; margin:20px auto; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+    </div>
+  </div>
+  
+
+  <div class="footer">
+    <p><b>Nombre:</b> Víctor Hugo Lopez | <b>No. Control:</b> 0860</p>
+    <p>4to Semestre | Grupo J | Especialidad:Programación</p>
+  </div>
+
+</body>
+</html>

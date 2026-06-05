@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Pacientes - Clínica Dental Víctor</title>
+<style>
+  body { 
+    margin: 0; 
+    padding: 0; 
+    font-family: Arial, sans-serif; 
+    background-color: #f4f9fc; 
+    padding-bottom: 120px; /* Espacio para que el footer no tape la tabla */
+  }
+
+  /* BARRA VERDE AL 100% */
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #3fc079;
+    width: 100%;
+  }
+
+  ul li {
+    float: left;
+  }
+
+  ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  ul li a:hover {
+    background-color: #5ae779;
+  }
+
+  .container {
+    padding: 40px;
+  }
+
+  /* CUADRO BLANCO CON BORDES REDONDEADOS Y SOMBRA */
+  .card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  h2 {
+    color: #333;
+    border-bottom: 2px solid #3fc079;
+    padding-bottom: 10px;
+    margin-top: 0;
+  }
+
+  /* ESTILO DE LA TABLA */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+  }
+
+  table, th, td {
+    border: 1px solid #ddd;
+  }
+
+  th {
+    background-color: #3fc079;
+    color: white;
+    padding: 12px;
+    text-align: left;
+  }
+
+  td {
+    padding: 10px;
+    color: #444;
+  }
+
+  tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+
+  tr:hover {
+    background-color: #f1f1f1;
+  }
+
+  /* FOOTER */
+  .footer {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+  }
+  /*Bar navigation anim*/
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-weight: bold;
+  position: relative;
+  transition: all 0.3s ease; /* Animación suave */
+}
+
+ul li a:hover {
+  background-color: #5ae779;
+  transform: scale(1.1); /* Se agranda un poco */
+}
+
+/* Línea animada debajo del enlace */
+ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 3px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+
+</style>
+</head>
+<body>
+
+  <ul>
+    <li><a href="pg.html">Inicio</a></li>
+    <li><a href="clientes.html">Clientes</a></li>
+    <li><a href="dentistas.html">Dentistas</a></li>
+    <li><a href="hc.html">Historial Clinico</a></li>
+    <li><a href="salas.html">Salas</a></li>
+  </ul>
+
+<div class="container">
+  <div class="card">
+    <h2>Registro de Clientes</h2>
+    <p>Información detallada de los pacientes registrados en la base de datos <b>Consultorio</b>.</p>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nombre Completo</th>
+          <th>Edad</th>
+          <th>Sexo</th>
+          <th>Alergia</th>
+          <th>Teléfono</th>
+          <th>Correo Electrónico</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>P-002</td>
+          <td>Roberto Castañeda Vázquez</td>
+          <td>55</td>
+          <td>M</td>
+          <td>Sulfas</td>
+          <td>6568704456</td>
+          <td>roberto.cast55@gmail.com</td>
+        </tr>
+        <tr>
+          <td>P-003</td>
+          <td>Héctor Ramírez Delgado</td>
+          <td>40</td>
+          <td>M</td>
+          <td>Ibuprofeno</td>
+          <td>6562107745</td>
+          <td>hector.ramirez40@gmail.com</td>
+        </tr>
+        <tr>
+          <td>P-004</td>
+          <td>Ricardo Salazar Torres</td>
+          <td>31</td>
+          <td>M</td>
+          <td>Penicilina</td>
+          <td>6564419823</td>
+          <td>rsalazar31@gmail.com</td>
+        </tr>
+        <tr>
+          <td>P-005</td>
+          <td>Daniela Ortiz Méndez</td>
+          <td>22</td>
+          <td>F</td>
+          <td>Ninguna</td>
+          <td>6563321098</td>
+          <td>daniela.ortiz22@gmail.com</td>
+        </tr>
+        <tr>
+          <td>P-006</td>
+          <td>Valeria Campos Luna</td>
+          <td>18</td>
+          <td>F</td>
+          <td>Ninguna</td>
+          <td>6569983201</td>
+          <td>valeria.campos18@gmail.com</td>
+        </tr>
+        <tr>
+          <td>P-007</td>
+          <td>Diego Armando Vega Soto</td>
+          <td>20</td>
+          <td>M</td>
+          <td>Ninguna</td>
+          <td>6569342210</td>
+          <td>diego.vega20@gmail.com</td>
+        </tr>
+        <tr>
+          <td>P-008</td>
+          <td>Luis Fernando Ortega Ruiz</td>
+          <td>29</td>
+          <td>M</td>
+          <td>Ninguna</td>
+          <td>6567195532</td>
+          <td>lfortega29@gmail.com</td>
+        </tr>
+        <tr>
+          <td>P-009</td>
+          <td>Patricia Núñez Herrera</td>
+          <td>36</td>
+          <td>F</td>
+          <td>Látex</td>
+          <td>6564021189</td>
+          <td>paty.nh36@gmail.com</td>
+        </tr>
+        <tr>
+          <td>P-010</td>
+          <td>Teresa Maldonado Cruz</td>
+          <td>50</td>
+          <td>F</td>
+          <td>Aspirina</td>
+          <td>6562889074</td>
+          <td>teresa.mc47@gmail.com</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="footer">
+  <p><b>Nombre:</b> Víctor Hugo Lopez | <b>No. Control:</b> 0860</p>
+  <p>4to Semestre | Grupo J | Especialidad:Programación</p>
+</div>
+
+</body>
+</html>

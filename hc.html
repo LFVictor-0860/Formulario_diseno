@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Historial Clínico - Clínica Dental Víctor</title>
+<style>
+  body { 
+    margin: 0; 
+    padding: 0; 
+    font-family: Arial, sans-serif; 
+    background-color: #f4f9fc; 
+    padding-bottom: 120px; 
+  }
+
+  /* BARRA VERDE AL 100% */
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #3fc079;
+    width: 100%;
+  }
+
+  ul li {
+    float: left;
+  }
+
+  ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  ul li a:hover {
+    background-color: #5ae779;
+  }
+
+  .container {
+    padding: 40px;
+  }
+
+  /* CUADRO BLANCO CON BORDES REDONDEADOS Y SOMBRA */
+  .card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  h2 {
+    color: #333;
+    border-bottom: 2px solid #3fc079;
+    padding-bottom: 10px;
+    margin-top: 0;
+  }
+
+  /* ESTILO DE LA TABLA */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 13px;
+  }
+
+  table, th, td {
+    border: 1px solid #ddd;
+  }
+
+  th {
+    background-color: #3fc079;
+    color: white;
+    padding: 12px;
+    text-align: left;
+  }
+
+  td {
+    padding: 10px;
+    color: #444;
+  }
+
+  tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+
+  tr:hover {
+    background-color: #f1f1f1;
+  }
+
+/* FOOTER */
+.footer {
+background-color: #222;
+color: rgb(255, 255, 255);
+padding: 20px;
+text-align: center;
+width: 100%;
+  }
+/*Bar navigation anim*/
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-weight: bold;
+  position: relative;
+  transition: all 0.3s ease; /* Animación suave */
+}
+
+ul li a:hover {
+  background-color: #5ae779;
+  transform: scale(1.1); /* Se agranda un poco */
+}
+
+/* Línea animada debajo del enlace */
+ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 3px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+
+ul li a:hover::after {
+  width: 100%; /* Se expande la línea al pasar el cursor */
+}
+
+</style>
+</head>
+<body>
+
+  <ul>
+    <li><a href="pg.html">Inicio</a></li>
+    <li><a href="clientes.html">Clientes</a></li>
+    <li><a href="dentistas.html">Dentistas</a></li>
+    <li><a href="hc.html">Historial Clinico</a></li>
+    <li><a href="salas.html">Salas</a></li>
+  </ul>
+
+<div class="container">
+  <div class="card">
+    <h2>Historial Clínico</h2>
+    <p>Seguimiento de citas y tratamientos de la colección <b>historial_clinico</b>.</p>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Doctor Responsable</th>
+          <th>Historial / Tratamiento</th>
+          <th>Sala</th>
+          <th>Duración (min)</th>
+          <th>Hora</th>
+          <th>Adeudo ($)</th>
+          <th>Reprogramación</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>HC-001</td>
+          <td>Natalia</td>
+          <td>Colocacion de coronas</td>
+          <td>Tres</td>
+          <td>50</td>
+          <td>1:30 pm</td>
+          <td>900</td>
+          <td>Ninguna</td>
+        </tr>
+        <tr>
+          <td>HC-002</td>
+          <td>Andrea</td>
+          <td>Control de ortodoncia</td>
+          <td>Cuatro</td>
+          <td>30</td>
+          <td>12:40 pm</td>
+          <td>0</td>
+          <td>Ninguna</td>
+        </tr>
+        <tr>
+          <td>HC-004</td>
+          <td>Paula</td>
+          <td>Endodoncia molar</td>
+          <td>Tres</td>
+          <td>40</td>
+          <td>6:00 pm</td>
+          <td>650</td>
+          <td>Jueves 18 a 6:00 pm</td>
+        </tr>
+        <tr>
+          <td>HC-005</td>
+          <td>Sergio</td>
+          <td>Implante dental</td>
+          <td>Cinco</td>
+          <td>45</td>
+          <td>7:10 pm</td>
+          <td>780</td>
+          <td>Martes 11 a 7:10 pm</td>
+        </tr>
+        <tr>
+          <td>HC-006</td>
+          <td>Daniel</td>
+          <td>Ajuste de brackets</td>
+          <td>Cuatro</td>
+          <td>20</td>
+          <td>11:10 am</td>
+          <td>350</td>
+          <td>Ninguna</td>
+        </tr>
+        <tr>
+          <td>HC-007</td>
+          <td>Carlos</td>
+          <td>Limpieza y selladores</td>
+          <td>Uno</td>
+          <td>20</td>
+          <td>10:00 am</td>
+          <td>150</td>
+          <td>Viernes 21 a 10:00 am</td>
+        </tr>
+        <tr>
+          <td>HC-008</td>
+          <td>Jorge</td>
+          <td>Revision general</td>
+          <td>Dos</td>
+          <td>15</td>
+          <td>5:40 pm</td>
+          <td>200</td>
+          <td>Miercoles 14 a 5:40 pm</td>
+        </tr>
+        <tr>
+          <td>HC-009</td>
+          <td>Miguel</td>
+          <td>Revision de ortodoncia</td>
+          <td>Uno</td>
+          <td>25</td>
+          <td>9:20 am</td>
+          <td>0</td>
+          <td>Ninguna</td>
+        </tr>
+        <tr>
+          <td>HC-010</td>
+          <td>Laura</td>
+          <td>Limpieza general</td>
+          <td>Dos</td>
+          <td>30</td>
+          <td>4:30 pm</td>
+          <td>420</td>
+          <td>Martes 12 a 4:30 pm</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="footer">
+  <p><b>Nombre:</b> Víctor Hugo Lopez | <b>No. Control:</b> 0860</p>
+  <p>4to Semestre | Grupo J | Especialidad: Programación</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Salas - Clínica Dental Víctor</title>
+<style>
+  body { 
+    margin: 0; 
+    padding: 0; 
+    font-family: Arial, sans-serif; 
+    background-color: #f4f9fc; 
+    padding-bottom: 120px; 
+  }
+
+  /* BARRA VERDE AL 100% */
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #3fc079;
+    width: 100%;
+  }
+
+  ul li {
+    float: left;
+  }
+
+  ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  ul li a:hover {
+    background-color: #5ae779;
+  }
+
+  .container {
+    padding: 40px;
+  }
+
+  /* CUADRO BLANCO CON BORDES REDONDEADOS Y SOMBRA */
+  .card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  h2 {
+    color: #333;
+    border-bottom: 2px solid #3fc079;
+    padding-bottom: 10px;
+    margin-top: 0;
+  }
+
+  /* ESTILO DE LA TABLA */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 13px;
+  }
+
+  table, th, td {
+    border: 1px solid #ddd;
+  }
+
+  th {
+    background-color: #3fc079;
+    color: white;
+    padding: 12px;
+    text-align: left;
+  }
+
+  td {
+    padding: 10px;
+    color: #444;
+  }
+
+  tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+
+  tr:hover {
+    background-color: #f1f1f1;
+  }
+
+  /* FOOTER */
+  .footer {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+  }
+  /*Bar navigation anim*/
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-weight: bold;
+  position: relative;
+  transition: all 0.3s ease; /* Animación suave */
+}
+
+ul li a:hover {
+  background-color: #5ae779;
+  transform: scale(1.1); /* Se agranda un poco */
+}
+
+/* Línea animada debajo del enlace */
+ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 3px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+
+</style>
+</head>
+<body>
+
+  <ul>
+    <li><a href="pg.html">Inicio</a></li>
+    <li><a href="clientes.html">Clientes</a></li>
+    <li><a href="dentistas.html">Dentistas</a></li>
+    <li><a href="hc.html">Historial Clinico</a></li>
+    <li><a href="salas.html">Salas</a></li>
+  </ul>
+
+<div class="container">
+  <div class="card">
+    <h2>Gestión de Salas y Equipamiento</h2>
+    <p>Estado actual y eficiencia operativa de las áreas de la clínica (Colección <b>salas</b>).</p>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Tipo de Sala</th>
+          <th>Estado</th>
+          <th>Equipamiento</th>
+          <th>Última Limpieza</th>
+          <th>Eficiencia Operativa</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>S-001</td>
+          <td>Consulta</td>
+          <td>Disponible</td>
+          <td>Equipo de limpieza y sillones</td>
+          <td>15 minutos</td>
+          <td>Perfecta</td>
+        </tr>
+        <tr>
+          <td>S-002</td>
+          <td>Esterilizacion</td>
+          <td>Ocupada</td>
+          <td>Area de desinfeccion</td>
+          <td>15 minutos</td>
+          <td>En proceso</td>
+        </tr>
+        <tr>
+          <td>S-003</td>
+          <td>Rayos X</td>
+          <td>Disponible</td>
+          <td>Equipo de radiografia digital</td>
+          <td>1 hora</td>
+          <td>Buena</td>
+        </tr>
+        <tr>
+          <td>S-004</td>
+          <td>Consulta</td>
+          <td>Disponible</td>
+          <td>Equipo de revision general</td>
+          <td>30 minutos</td>
+          <td>Perfecta</td>
+        </tr>
+        <tr>
+          <td>S-006</td>
+          <td>Consulta</td>
+          <td>Disponible</td>
+          <td>Equipo de extraccion</td>
+          <td>2 horas</td>
+          <td>Buena</td>
+        </tr>
+        <tr>
+          <td>S-007</td>
+          <td>Cirugia</td>
+          <td>Mantenimiento</td>
+          <td>Equipo quirurgico completo</td>
+          <td>5 horas</td>
+          <td>Ajuste de herramienta central</td>
+        </tr>
+        <tr>
+          <td>S-008</td>
+          <td>Consulta</td>
+          <td>Disponible</td>
+          <td>Equipo de limpieza</td>
+          <td>1 hora</td>
+          <td>Perfecta</td>
+        </tr>
+        <tr>
+          <td>S-009</td>
+          <td>Esterilizacion</td>
+          <td>Disponible</td>
+          <td>Autoclave</td>
+          <td>20 minutos</td>
+          <td>Perfecta</td>
+        </tr>
+        <tr>
+          <td>S-010</td>
+          <td>Rayos X</td>
+          <td>Mantenimiento</td>
+          <td>Maquina de radiografia</td>
+          <td>6 horas</td>
+          <td>Revision pendiente</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="footer">
+  <p><b>Nombre:</b> Víctor Hugo Lopez | <b>No. Control:</b> 0860</p>
+  <p>4to Semestre | Grupo J | Especialidad: Programación</p>
+</div>
+
+</body>
+</html>

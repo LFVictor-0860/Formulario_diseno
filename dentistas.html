@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dentistas - Clínica Dental Víctor</title>
+<style>
+  body { 
+    margin: 0; 
+    padding: 0; 
+    font-family: Arial, sans-serif; 
+    background-color: #f4f9fc; 
+    padding-bottom: 120px; 
+  }
+
+  /* BARRA VERDE AL 100% */
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #3fc079;
+    width: 100%;
+  }
+
+  ul li {
+    float: left;
+  }
+
+  ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  ul li a:hover {
+    background-color: #5ae779;
+  }
+
+  .container {
+    padding: 40px;
+  }
+
+  /* CUADRO BLANCO CON BORDES REDONDEADOS Y SOMBRA */
+  .card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  h2 {
+    color: #333;
+    border-bottom: 2px solid #3fc079;
+    padding-bottom: 10px;
+    margin-top: 0;
+  }
+
+  /* ESTILO DE LA TABLA */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 13px;
+  }
+
+  table, th, td {
+    border: 1px solid #ddd;
+  }
+
+  th {
+    background-color: #3fc079;
+    color: white;
+    padding: 12px;
+    text-align: left;
+  }
+
+  td {
+    padding: 10px;
+    color: #444;
+  }
+
+  tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+
+  tr:hover {
+    background-color: #f1f1f1;
+  }
+/* FOOTER */
+.footer {
+background-color: #222;
+color: white;
+padding: 20px;
+text-align: center;
+width: 100%;
+  }
+/*Bar navigation anim*/
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-weight: bold;
+  position: relative;
+  transition: all 0.3s ease; /* Animación suave */
+}
+
+ul li a:hover {
+  background-color: #5ae779;
+  transform: scale(1.1); /* Se agranda un poco */
+}
+
+/* Línea animada debajo del enlace */
+ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 3px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+
+</style>
+</head>
+<body>
+
+  <ul>
+    <li><a href="pg.html">Inicio</a></li>
+    <li><a href="clientes.html">Clientes</a></li>
+    <li><a href="dentistas.html">Dentistas</a></li>
+    <li><a href="hc.html">Historial Clinico</a></li>
+    <li><a href="salas.html">Salas</a></li>
+  </ul>
+
+<div class="container">
+  <div class="card">
+    <h2>Registro de Dentistas</h2>
+    <p>Información detallada de los especialistas registrados en la colección <b>dentistas</b> de MongoDB.</p>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nombre del Doctor</th>
+          <th>Especialidad</th>
+          <th>Turno</th>
+          <th>Teléfono</th>
+          <th>Cédula</th>
+          <th>RFC</th>
+          <th>Horario</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>D-001</td>
+          <td>Doc. Castillo Fernando</td>
+          <td>Odontopediatria</td>
+          <td>Mañana</td>
+          <td>4526563819022</td>
+          <td>8321904</td>
+          <td>CAFR930718QWF</td>
+          <td>Lun-Vie 8:30 a 14:30</td>
+        </tr>
+        <tr>
+          <td>D-003</td>
+          <td>Doc. Ramrez Larrey</td>
+          <td>Ortodoncia</td>
+          <td>Mañana</td>
+          <td>4526563417920</td>
+          <td>7845123</td>
+          <td>RALU850112HJC</td>
+          <td>Lun-Vie 8:00 a 14:00</td>
+        </tr>
+        <tr>
+          <td>D-004</td>
+          <td>Doc. Sanchez Paola</td>
+          <td>Periodoncia</td>
+          <td>Mañana</td>
+          <td>4526564106623</td>
+          <td>9987214</td>
+          <td>SAPA880911TRC</td>
+          <td>Lun-Sab 9:00 a 13:00</td>
+        </tr>
+        <tr>
+          <td>D-005</td>
+          <td>Doc. Vega Natalia</td>
+          <td>Ortodoncia</td>
+          <td>Mañana</td>
+          <td>4526565227811</td>
+          <td>4412879</td>
+          <td>VENA910602PAS</td>
+          <td>Lun-Vie 9:00 a 15:00</td>
+        </tr>
+        <tr>
+          <td>D-006</td>
+          <td>Doc. Herrera Daniel</td>
+          <td>Implantologia</td>
+          <td>Tarde</td>
+          <td>4526567721839</td>
+          <td>5412398</td>
+          <td>HEDA920305JDF</td>
+          <td>Lun-Vie 15:00 a 21:00</td>
+        </tr>
+        <tr>
+          <td>D-007</td>
+          <td>Doc. Rios Carlos</td>
+          <td>Endodoncia</td>
+          <td>Tarde</td>
+          <td>4526563306619</td>
+          <td>8874123</td>
+          <td>RICA860514ZXC</td>
+          <td>Lun-Vie 13:00 a 19:00</td>
+        </tr>
+        <tr>
+          <td>D-008</td>
+          <td>Doc. Lopez Andrea</td>
+          <td>Periodoncia</td>
+          <td>Mañana</td>
+          <td>4526567194902</td>
+          <td>3345120</td>
+          <td>LOAN940808DNM</td>
+          <td>Lun-Sab 8:00 a 12:00</td>
+        </tr>
+        <tr>
+          <td>D-009</td>
+          <td>Doc. Navarro Sergio</td>
+          <td>Implantologia</td>
+          <td>Tarde</td>
+          <td>4526562489935</td>
+          <td>5598712</td>
+          <td>NASP890251AGT</td>
+          <td>Lun-Vie 14:30 a 20:30</td>
+        </tr>
+        <tr>
+          <td>D-010</td>
+          <td>Doc. Mendez Jorge</td>
+          <td>Cirugia Oral</td>
+          <td>Tarde</td>
+          <td>4526569184476</td>
+          <td>6621340</td>
+          <td>MEJO870129QW10</td>
+          <td>Mar-Sab 14:00 a 19:00</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="footer">
+  <p><b>Nombre:</b> Víctor Hugo Lopez | <b>No. Control:</b> 0860</p>
+  <p>4to Semestre | Grupo J | Especialidad: Programación</p>
+</div>
+
+</body>
+</html>
